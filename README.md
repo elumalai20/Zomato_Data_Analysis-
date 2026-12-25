@@ -10,4 +10,3 @@ ncludes:
 - API endpoints
 - Skills demonstrated
 - Future improvements
-   Download README.md
